@@ -1,0 +1,9 @@
+{
+  "name": "generate-fresh-ideas",
+  "version": "1.0.0",
+  "description": "Turn any source material into 5 distinct content angles via five creative lenses, not summaries or paraphrases.",
+  "author": {
+    "name": "king2kiaine",
+    "url": "https://github.com/king2kiaine"
+  }
+}

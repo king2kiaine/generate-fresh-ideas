@@ -1,0 +1,2 @@
+# 强制 LF 换行符，确保 Windows / macOS 检出一致
+* text=auto eol=lf
